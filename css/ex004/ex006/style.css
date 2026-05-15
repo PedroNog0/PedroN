@@ -1,0 +1,8 @@
+body
+div{
+    background-color: rgb(255, 8, 8);
+    width: 20px;
+    height: 20px;
+    /* top, right, botton, left tags para cada lateral da borda*/
+    border: 3px solid blueviolet;
+}

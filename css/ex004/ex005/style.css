@@ -1,0 +1,33 @@
+body{
+background-color: rgb(247, 247, 247);
+
+/* para estilizar IDs, usamos "#" */
+/* para estilizar Classes, usamos "." */
+
+}
+h1#Titulo-principal{
+    background-color: aliceblue;
+    font-size: 50px;
+}
+
+.Modulo{
+   background-color: brown;
+   color: aliceblue;
+   text-align: center;
+   font-size: 40px;
+
+}
+.Basico{
+background-color: yellow;
+
+
+}
+.Intermediario{
+    background-color: red;
+}
+.Avançado{
+    background-color: greenyellow;
+}
+.destaque{
+  background-color: rgb(11, 231, 41);
+}

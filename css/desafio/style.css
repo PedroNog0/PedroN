@@ -1,0 +1,10 @@
+body
+#vermelho:hover{
+    background-color: red;
+}
+#verde:hover{
+    background-color: greenyellow;
+}
+#azul:hover{
+    background-color: blue;
+}
